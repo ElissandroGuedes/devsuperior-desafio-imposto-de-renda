@@ -1,0 +1,14 @@
+C:\Users\sandr\source\repos\ContribuintesOOeLista\bin\Debug\net8.0\ContribuintesOOeLista.exe
+C:\Users\sandr\source\repos\ContribuintesOOeLista\bin\Debug\net8.0\ContribuintesOOeLista.deps.json
+C:\Users\sandr\source\repos\ContribuintesOOeLista\bin\Debug\net8.0\ContribuintesOOeLista.runtimeconfig.json
+C:\Users\sandr\source\repos\ContribuintesOOeLista\bin\Debug\net8.0\ContribuintesOOeLista.dll
+C:\Users\sandr\source\repos\ContribuintesOOeLista\bin\Debug\net8.0\ContribuintesOOeLista.pdb
+C:\Users\sandr\source\repos\ContribuintesOOeLista\obj\Debug\net8.0\ContribuintesOOeLista.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sandr\source\repos\ContribuintesOOeLista\obj\Debug\net8.0\ContribuintesOOeLista.AssemblyInfoInputs.cache
+C:\Users\sandr\source\repos\ContribuintesOOeLista\obj\Debug\net8.0\ContribuintesOOeLista.AssemblyInfo.cs
+C:\Users\sandr\source\repos\ContribuintesOOeLista\obj\Debug\net8.0\ContribuintesOOeLista.csproj.CoreCompileInputs.cache
+C:\Users\sandr\source\repos\ContribuintesOOeLista\obj\Debug\net8.0\ContribuintesOOeLista.dll
+C:\Users\sandr\source\repos\ContribuintesOOeLista\obj\Debug\net8.0\refint\ContribuintesOOeLista.dll
+C:\Users\sandr\source\repos\ContribuintesOOeLista\obj\Debug\net8.0\ContribuintesOOeLista.pdb
+C:\Users\sandr\source\repos\ContribuintesOOeLista\obj\Debug\net8.0\ContribuintesOOeLista.genruntimeconfig.cache
+C:\Users\sandr\source\repos\ContribuintesOOeLista\obj\Debug\net8.0\ref\ContribuintesOOeLista.dll
